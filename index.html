@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AOSE Clothing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ================= CSS ================= -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: black;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #111;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        .container {
+            padding: 40px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .product {
+            background: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        .product img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            margin: 15px 0 10px;
+        }
+
+        .product p {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .product button {
+            padding: 10px 20px;
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .product button:hover {
+            background: #333;
+        }
+
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>AOSE Clothing</h1>
+    <p>Premium Street Wear</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Best Sellers</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Best Sellers</h2>
+
+    <div class="products">
+
+        <!-- ===== Product 1 ===== -->
+        <div class="product">
+            <img src="https://via.placeholder.com/300" alt="Hoodie">
+            <h3>Black Hoodie</h3>
+            <p>₹1999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- ===== Product 2 ===== -->
+        <div class="product">
+            <img src="https://via.placeholder.com/300" alt="Tshirt">
+            <h3>White T-Shirt</h3>
+            <p>₹999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- ===== Product 3 ===== -->
+        <div class="product">
+            <img src="https://via.placeholder.com/300" alt="Jacket">
+            <h3>Denim Jacket</h3>
+            <p>₹2499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- ===== Product 4 ===== -->
+        <div class="product">
+            <img src="https://via.placeholder.com/300" alt="Cap">
+            <h3>Black Cap</h3>
+            <p>₹499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- ===== Product 5 ===== -->
+        <div class="product">
+            <img src="https://via.placeholder.com/300" alt="Sweatshirt">
+            <h3>Grey Sweatshirt</h3>
+            <p>₹1499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- ===== Product 6 ===== -->
+        <div class="product">
+            <img src="https://via.placeholder.com/300" alt="Joggers">
+            <h3>Jogger Pants</h3>
+            <p>₹1299</p>
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 AOSE Clothing. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
